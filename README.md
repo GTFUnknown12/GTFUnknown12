@@ -38,6 +38,13 @@ Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa ya
   <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
 </div>
 
+<p align="left">
+<a href="https://github.com/penuliscode">
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=penuliscode&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=GTFUnknown12&layout=compact&theme=algolia"/>
+</a>
+</p>
+
 <div align="center">
   <br>
   <i style="color: #FFD700; text-shadow: 0 0 5px #FFD700;">"@GrivinWRevel"</i>
