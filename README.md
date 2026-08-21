@@ -9,10 +9,11 @@
 </div>
 
 <br/>
+# HALO!! SEMUA!
+### 🌌 Sel
+Selamat datang! Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa yang berkecimpun pada dunia it terutama Website Development dan juga Machine learning,
 
-### 🌌 Menuju Kehampaan
-Selamat datang di GitHub saya! Saya adalah mahasiswa Teknik Informatika yang didorong oleh hasrat untuk membangun aplikasi web *full-stack* yang tangguh dan menjelajahi ranah *machine learning* yang menakjubkan, semuanya dibalut dalam estetika bertema gelap yang imersif.
-
+**Fokus saya antara lain:** <br>
 - 🔭 Sangat berfokus pada **Full-Stack Web Development** dan bereksperimen dengan model **Machine Learning**.
 - 💻 Membangun RESTful API yang komprehensif, *frontend* yang responsif, dan prediksi data yang cerdas.
 - 🎨 Mengembangkan ruang kreatif dengan membuat animasi 3D di Blender dan merancang GUI/aset kustom untuk mod *game sandbox* luar angkasa.
