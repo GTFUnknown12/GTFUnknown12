@@ -41,7 +41,7 @@ Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa ya
 
 <p align="left">
 <a href="https://github.com/GTFUnknown12">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=penuliscode&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=GTFUnknown12&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=GTFUnknown12&layout=compact&theme=algolia"/>
 </a>
 </p>
