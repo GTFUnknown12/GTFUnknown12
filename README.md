@@ -1,23 +1,23 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:010014,100:0022AA&height=220&section=header&text=Berkarya%20di%20Kehampaan%20Neon&fontSize=45&animation=fadeIn&fontAlignY=38&desc=Teknik%20Informatika%20%7C%20Full-Stack%20Web%20%7C%20Machine%20Learning&descAlignY=55&descAlign=50&fontColor=FFD700&textBg=false" alt="Header Banner" />
+  <img src="https://vercel.app" alt="Header Banner" />
 </div>
 
-<h1 align="center">⚡ SELAMAT DATANG SEMUA!! ⚡</h1>
+<h1 align="center" style="color: #00F3FF; text-shadow: 0 0 10px #00F3FF, 0 0 20px #0022AA;">⚡ SELAMAT DATANG SEMUA!! ⚡</h1>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0066FF&center=true&vCenter=true&width=600&lines=Pengembang+Full-Stack+Web;Penggiat+Machine+Learning;Animator+3D+Blender;Modder+Stellaris" alt="Typing SVG" />
+  <img src="https://demolab.com" alt="Typing SVG" />
 </div>
 
 <br/>
 
-<h1 align="center" style="color: #FFD700; text-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700;">BIODATA</h1>
+<h1 align="center" style="color: #FF007F; text-shadow: 0 0 10px #FF007F, 0 0 20px #FF007F, 0 0 30px #000000;">⚡ BIODATA ⚡</h1>
 
 ### Tentang saya :
-Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa yang berkecimpun pada dunia it terutama Website Development dan juga Machine learning,
+Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa yang berkecimpung pada dunia IT terutama Website Development dan juga Machine Learning.
 
 **Fokus saya antara lain:** <br>
 - 🔭 Sangat berfokus pada **Full-Stack Web Development** dan bereksperimen dengan model **Machine Learning**.
-- 💻 Membangun RESTful API yang komprehensif, *frontend* yang responsif, dan prediksi data yang cerdas..
+- 💻 Membangun RESTful API yang komprehensif, *frontend* yang responsif, dan prediksi data yang cerdas.
 <br/>
 
 ### 🛠️ Teknologi & Tools
@@ -40,5 +40,5 @@ Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa ya
 
 <div align="center">
   <br>
-  <i style="color: #FFD700; text-shadow: 0 0 5px #FFD700;">"@GrivinWRevel"</i>
+  <i style="color: #00F3FF; text-shadow: 0 0 5px #00F3FF;">"@GrivinWRevel"</i>
 </div>
