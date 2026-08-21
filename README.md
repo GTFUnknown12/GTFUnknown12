@@ -5,7 +5,7 @@
 <h1 align="center">⚡ SELAMAT DATANG SEMUA!! ⚡</h1>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0066FF&center=true&vCenter=true&width=600&lines=Pengembang+Full-Stack+Web;Penggiat+Machine+Learning;Animator+3D+Blender;Modder+Stellaris" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0066FF&center=true&vCenter=true&width=600&lines=Pengembang+Full-Stack+Web;Penggiat+Machine+Learning;Animator+3D+Blender;hehehe" alt="Typing SVG" />
 </div>
 
 <br/>
