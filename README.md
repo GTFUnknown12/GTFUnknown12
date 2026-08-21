@@ -19,9 +19,7 @@ Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa ya
 - 🔭 Sangat berfokus pada **Full-Stack Web Development** dan ilmu pada **Machine Learning**.
 - 💻 Membangun RESTful API yang komprehensif, *frontend* yang responsif, dan prediksi data yang cerdas..
 <br/>
-
 ### 🛠️ Teknologi & Tools
-
 <div align="center">
   <br/>
   <!-- Web Development -->
