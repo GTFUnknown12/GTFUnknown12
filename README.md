@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:010014,100:0022AA&height=220&section=header&text=Berkarya%20di%20Kehampaan%20Neon&fontSize=45&animation=fadeIn&fontAlignY=38&desc=Teknik%20Informatika%20%7C%20Full-Stack%20Web%20%7C%20Machine%20Learning&descAlignY=55&descAlign=50&fontColor=#FFD700" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:010014,100:0022AA&height=220&section=header&text=Berkarya%20di%20Kehampaan%20Neon&fontSize=45&animation=fadeIn&fontAlignY=38&desc=Teknik%20Informatika%20%7C%20Full-Stack%20Web%20%7C%20Machine%20Learning&descAlignY=55&descAlign=50&fontColor=FFD700&textBg=false" alt="Header Banner" />
 </div>
 
 <h1 align="center">⚡ Rengkuh Kehampaan Gelap ⚡</h1>
@@ -10,7 +10,7 @@
 
 <br/>
 
-# HALO!! SEMUA!
+<h1 align="center" style="color: #FFD700; text-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700;">HALO!! SEMUA!</h1>
 
 ### Tentang saya :
 Selamat datang! Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa yang berkecimpun pada dunia it terutama Website Development dan juga Machine learning,
@@ -42,5 +42,6 @@ Selamat datang! Perkenalkan nama saya **Grivin William Revel**, saya adalah seor
 </div>
 
 <div align="center">
-  <i>"@GrivinWRevel"</i>
+  <br>
+  <i style="color: #FFD700; text-shadow: 0 0 5px #FFD700;">"@GrivinWRevel"</i>
 </div>
