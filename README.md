@@ -9,8 +9,10 @@
 </div>
 
 <br/>
+
 # HALO!! SEMUA!
-### 🌌 Sel
+
+### Tentang saya :
 Selamat datang! Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa yang berkecimpun pada dunia it terutama Website Development dan juga Machine learning,
 
 **Fokus saya antara lain:** <br>
