@@ -10,7 +10,7 @@
 
 <br/>
 
-<h1 align="center" style="color: #FFD700; text-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700;">HALO!! SEMUA!</h1>
+<h1 align="center" style="color: #FFD700; text-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700;">Biodata</h1>
 
 ### Tentang saya :
 Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa yang berkecimpun pada dunia it terutama Website Development dan juga Machine learning,
