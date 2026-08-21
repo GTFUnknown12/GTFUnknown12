@@ -1,9 +1,10 @@
-## Hi there 👋
+# GREETING ALL 👋
 
 <!--
 **GTFUnknown12/GTFUnknown12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## ALLOW ME TO INTRODUCE MY SELF MY NAME IS GRIVIN
+
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
