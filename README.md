@@ -13,7 +13,7 @@
 <h1 align="center" style="color: #FFD700; text-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700;">BIODATA</h1>
 
 ### Tentang saya :
-Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa yang berkecimpun pada dunia it terutama Website Development dan juga Machine learning,
+Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa yang berkecimpung pada dunia it terutama Website Development dan juga Machine learning,
 
 **Fokus saya antara lain:** <br>
 - 🔭 Sangat berfokus pada **Full-Stack Web Development** dan bereksperimen dengan model **Machine Learning**.
