@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:010014,100:0022AA&height=220&section=header&text=Berkarya%20di%20Kehampaan%20Neon&fontSize=45&animation=fadeIn&fontAlignY=38&desc=Teknik%20Informatika%20%7C%20Full-Stack%20Web%20%7C%20Machine%20Learning&descAlignY=55&descAlign=50&fontColor=FFD700&textBg=false" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050517,100:FF0055&height=220&section=header&text=Berkarya%20di%20Kehampaan%20Neon&fontSize=45&animation=twinkling&fontAlignY=38&desc=Teknik%20Informatika%20%7C%20Full-Stack%20Web%20%7C%20Machine%20Learning&descAlignY=55&descAlign=50&fontColor=00FFFF&textBg=false" alt="Header Banner" />
 </div>
 
 <h1 align="center">⚡ SELAMAT DATANG SEMUA!! ⚡</h1>
