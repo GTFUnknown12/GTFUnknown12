@@ -5,7 +5,7 @@
 <h1 align="center">⚡ SELAMAT DATANG SEMUA!! ⚡</h1>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0066FF&center=true&vCenter=true&width=600&lines=Pengembang+Full-Stack+Web;Penggiat+Machine+Learning;Tech+Enthusiast;Backend+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0066FF&center=true&vCenter=true&width=600&lines=Pengembang+Full-Stack+Web;Penggiat+Machine+Learning;Animator+3D+Blender;Modder+Stellaris" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -13,22 +13,11 @@
 <h1 align="center" style="color: #FFD700; text-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700;">BIODATA</h1>
 
 ### Tentang saya :
-Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa Teknik Informatika yang berkecimpung pada dunia IT, terutama pada ranah *Web Development* dan *Machine Learning*. 
+Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa yang berkecimpun pada dunia it terutama Website Development dan juga Machine learning,
 
-**Fokus dan keahlian saya antara lain:** <br>
-- 🔭 **Full-Stack Web Development:** Merancang arsitektur *backend* yang tangguh (Node.js, Express, Laravel) dan mengintegrasikannya dengan sistem *database* relasional (MySQL) untuk menciptakan aplikasi manajemen data berskala menengah hingga besar yang efisien.
-- 🧠 **Machine Learning & Analitik Data:** Menerapkan algoritma cerdas menggunakan Python, khususnya pengembangan model Jaringan Saraf Tiruan (*Artificial Neural Network*) dengan metode *backpropagation* untuk mengolah dan memprediksi data historis secara presisi.
-- 💻 **Integrasi & RESTful API:** Membangun *Application Programming Interface* (API) yang aman dan komprehensif, merancang antarmuka *frontend* yang responsif, serta memastikan komunikasi aliran data berjalan lancar untuk mendukung sistem pengambilan keputusan.
-
-<br/>
-
-### 📊 Statistik Github (Live Data)
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GrivinWRevel&show_icons=true&hide_border=false&bg_color=010014&title_color=FFD700&text_color=00BBFF&icon_color=0044CC&border_color=001155" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GrivinWRevel&layout=compact&bg_color=010014&title_color=FFD700&text_color=00BBFF&hide_border=false&border_color=001155" alt="Top Languages" />
-</div>
-
+**Fokus saya antara lain:** <br>
+- 🔭 Sangat berfokus pada **Full-Stack Web Development** dan bereksperimen dengan model **Machine Learning**.
+- 💻 Membangun RESTful API yang komprehensif, *frontend* yang responsif, dan prediksi data yang cerdas..
 <br/>
 
 ### 🛠️ Teknologi & Tools
@@ -44,8 +33,9 @@ Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa Te
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <br/><br/>
-  <!-- Machine Learning -->
+  <!-- Machine Learning & Creative -->
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
 </div>
 
 <div align="center">
