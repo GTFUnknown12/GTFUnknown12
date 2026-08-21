@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:010014,100:0022AA&height=220&section=header&text=Berkarya%20di%20Kehampaan%20Neon&fontSize=45&animation=fadeIn&fontAlignY=38&desc=Teknik%20Informatika%20%7C%20Full-Stack%20Web%20%7C%20Machine%20Learning&descAlignY=55&descAlign=50&fontColor=FFD700&textBg=false" alt="Header Banner" />
 </div>
 
-<h1 align="center">⚡ Rengkuh Kehampaan Gelap ⚡</h1>
+<h1 align="center">⚡ SELAMAT DATANG SEMUA!! ⚡</h1>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0066FF&center=true&vCenter=true&width=600&lines=Pengembang+Full-Stack+Web;Penggiat+Machine+Learning;Animator+3D+Blender;Modder+Stellaris" alt="Typing SVG" />
@@ -13,7 +13,7 @@
 <h1 align="center" style="color: #FFD700; text-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700;">HALO!! SEMUA!</h1>
 
 ### Tentang saya :
-Selamat datang! Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa yang berkecimpun pada dunia it terutama Website Development dan juga Machine learning,
+Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa yang berkecimpun pada dunia it terutama Website Development dan juga Machine learning,
 
 **Fokus saya antara lain:** <br>
 - 🔭 Sangat berfokus pada **Full-Stack Web Development** dan bereksperimen dengan model **Machine Learning**.
