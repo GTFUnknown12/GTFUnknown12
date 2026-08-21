@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:010014,100:0022AA&height=220&section=header&text=Crafting%20in%20the%20Neon%20Void&fontSize=45&animation=fadeIn&fontAlignY=38&desc=Informatics%20Engineering%20%7C%20Full-Stack%20Web%20%7C%20Machine%20Learning&descAlignY=55&descAlign=50&fontColor=yellow" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:010014,100:0022AA&height=220&section=header&text=Crafting%20in%20the%20Neon%20Void&fontSize=45&animation=fadeIn&fontAlignY=38&desc=Informatics%20Engineering%20%7C%20Full-Stack%20Web%20%7C%20Machine%20Learning&descAlignY=55&descAlign=50&fontColor=#FFD700" alt="Header Banner" />
 </div>
 
 <h1 align="center">⚡ Embrace the Dark Void ⚡</h1>
