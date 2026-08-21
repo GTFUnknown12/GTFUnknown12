@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:010014,100:0022AA&height=220&section=header&text=Crafting%20in%20the%20Neon%20Void&fontSize=45&animation=fadeIn&fontAlignY=38&desc=Informatics%20Engineering%20%7C%20Full-Stack%20Web%20%7C%20Machine%20Learning&descAlignY=55&descAlign=50&fontColor=00BBFF" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:010014,100:0022AA&height=220&section=header&text=Crafting%20in%20the%20Neon%20Void&fontSize=45&animation=fadeIn&fontAlignY=38&desc=Informatics%20Engineering%20%7C%20Full-Stack%20Web%20%7C%20Machine%20Learning&descAlignY=55&descAlign=50&fontColor=yellow" alt="Header Banner" />
 </div>
 
 <h1 align="center">⚡ Embrace the Dark Void ⚡</h1>
@@ -38,17 +38,6 @@ Welcome to my GitHub! I am an Informatics Engineering (Teknik Informatika) stude
   <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
 </div>
 
-<br/>
-
-### 📈 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME_HERE&show_icons=true&hide_border=false&bg_color=010014&title_color=0066FF&text_color=00BBFF&icon_color=0044CC&border_color=001155" alt="GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME_HERE&hide_border=false&background=010014&ring=0066FF&fire=00BBFF&currStreakLabel=0044CC&border=001155" alt="GitHub Streak" />
-</div>
-
-<br/>
 
 <div align="center">
   <i>"Forging logic from the abyss, illuminated by dark blue neon."</i>
