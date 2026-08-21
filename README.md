@@ -10,17 +10,15 @@
 
 <br/>
 
-<h1 align="center" style="color: #FFD700; text-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700;">Biodata</h1>
+<h1 align="center" style="color: #FFD700; text-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700;">BIODATA</h1>
 
 ### Tentang saya :
 Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa yang berkecimpun pada dunia it terutama Website Development dan juga Machine learning,
 
 **Fokus saya antara lain:** <br>
 - 🔭 Sangat berfokus pada **Full-Stack Web Development** dan bereksperimen dengan model **Machine Learning**.
-- 💻 Membangun RESTful API yang komprehensif, *frontend* yang responsif, dan prediksi data yang cerdas.
-- 🎨 Mengembangkan ruang kreatif dengan membuat animasi 3D di Blender dan merancang GUI/aset kustom untuk mod *game sandbox* luar angkasa.
-- 🎮 Terpesona oleh mekanika kosmik dan kehampaan ( *the void* ), sering menjelajahi *game* seperti Stellaris, Terraria, dan Elite Dangerous.
-
+- 💻 Membangun RESTful API yang komprehensif, *frontend* yang responsif, dan prediksi data yang cerdas..
+- 
 <br/>
 
 ### 🛠️ Teknologi & Tools
