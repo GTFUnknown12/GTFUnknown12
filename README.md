@@ -1,26 +1,26 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:010014,100:0022AA&height=220&section=header&text=Crafting%20in%20the%20Neon%20Void&fontSize=45&animation=fadeIn&fontAlignY=38&desc=Informatics%20Engineering%20%7C%20Full-Stack%20Web%20%7C%20Machine%20Learning&descAlignY=55&descAlign=50&fontColor=#FFD700" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00051A&height=220&section=header&text=Berkarya%20di%20Kehampaan%20Neon&font=Oswald&fontSize=45&animation=twinkling&fontAlignY=38&desc=Teknik%20Informatika%20%7C%20Full-Stack%20Web%20%7C%20Machine%20Learning&descSize=20&descAlignY=58&descAlign=50&fontColor=FFE81F&textBg=false" alt="Header Banner" />
 </div>
 
-<h1 align="center">⚡ Embrace the Dark Void ⚡</h1>
+<h1 align="center">⚡ SELAMAT DATANG SEMUA!! ⚡</h1>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0066FF&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Machine+Learning+Enthusiast;Blender+3D+Animator;Stellaris+Modder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0066FF&center=true&vCenter=true&width=600&lines=Pengembang+Full-Stack+Web;Penggiat+Machine+Learning;Animator+3D+Blender;hehehe" alt="Typing SVG" />
 </div>
 
 <br/>
 
-### 🌌 Into the Abyss
-Welcome to my GitHub! I am an Informatics Engineering (Teknik Informatika) student driven by a passion for building robust full-stack web applications and exploring the fascinating realm of machine learning, all wrapped in an immersive, dark-themed aesthetic.
+<h1 align="center" style="color: #FFD700; text-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700;">BIODATA</h1>
 
-- 🔭 Deeply focused on **Full-Stack Web Development** and experimenting with **Machine Learning** models.
-- 💻 Building comprehensive RESTful APIs, responsive frontends, and intelligent data predictions.
-- 🎨 Cultivating a creative space by developing 3D animations in Blender and crafting custom GUI/assets for space sandbox mods.
-- 🎮 Fascinated by cosmic mechanics and the void, frequently exploring titles like Stellaris, Terraria, and Elite Dangerous.
+### Tentang saya :
+Perkenalkan nama saya **Grivin William Revel**, saya adalah seorang Mahasiswa yang berkecimpung pada dunia it terutama Website Development dan juga Machine learning,
 
+**Fokus saya antara lain:** <br>
+- 🔭 Sangat berfokus pada **Full-Stack Web Development** dan bereksperimen dengan model **Machine Learning**.
+- 💻 Membangun RESTful API yang komprehensif, *frontend* yang responsif, dan prediksi data yang cerdas..
 <br/>
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ Teknologi & Tools
 
 <div align="center">
   <br/>
@@ -38,7 +38,7 @@ Welcome to my GitHub! I am an Informatics Engineering (Teknik Informatika) stude
   <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
 </div>
 
-
 <div align="center">
-  <i>"Forging logic from the abyss, illuminated by dark blue neon."</i>
+  <br>
+  <i style="color: #FFD700; text-shadow: 0 0 5px #FFD700;">"@GrivinWRevel"</i>
 </div>
